@@ -1,0 +1,23 @@
+# From [cat-entities]
+QUARKUS_DATASOURCE_USERNAME=
+QUARKUS_DATASOURCE_PASSWORD=
+QUARKUS_DATASOURCE_JDBC_URL=jdbc:postgresql://somepostgres:5432/cat
+QUARKUS_MAILER_DEVSERVICES_ENABLED=false
+QUARKUS_FLYWAY_MIGRATE-AT-START=false
+QUARKUS_FLYWAY_BASELINE-ON-MIGRATE=false
+
+# From [cat-repositories]
+QUARKUS_KEYCLOAK_ADMIN-CLIENT_SERVER-URL=https://keycloak.demo.com
+QUARKUS_KEYCLOAK_ADMIN-CLIENT_REALM=cat
+
+# From [cat-api]
+QUARKUS_OIDC_AUTH-SERVER-URL=https://keycloak.demo.com/realms/cat
+#QUARKUS_DEVSERVICES_ENABLED=false => disabled in qwarkus PROD mode.
+API_HTML_KEYCLOAK_URL=https://keycloak.demo.com
+API_HTML_KEYCLOAK_REALM=cat
+API_HTML_KEYCLOAK_JAVASCRIPT_ADAPTER=https://keycloak.demo.com/js/keycloak.js
+#QUARKUS_SMALLRYE-OPENAPI_INFO-TITLE=Compliance Assessment Toolkit (CAT4FAIR) - API #=>  Is build time fixed. cannot be changed @ runtime.
+QUARKUS_SMALLRYE-OPENAPI_INFO-DESCRIPTION=FAIR Compliance Assessment Toolkit (CAT4FAIR) - API : The Compliance Assessment Toolkit will support the EOSC FAIR policy with services to encode, record, and query compliance with the policy. To do so, a wide range of compliance requirements (FAIR, TRUST, PID Policy, Reproducibility, GDPR, Licences) will be evaluated as use cases for definition of a conceptual model. At the same time, vocabularies, concepts, and designs are intended to be re-usable for other compliance needs: TRUST, FAIR, POSI, CARE, Data Commons, etc. This will be followed by a supporting service specification (the framework), accompanied  by development and testing of operational services for FAIR Compliance monitoring. Though primarily aimed at machine-actionable operations, the API-based services will be complemented by user interfaces to broaden its use.
+QUARKUS_SMALLRYE-OPENAPI_INFO-CONTACT-NAME=Development Team
+QUARKUS_SMALLRYE-OPENAPI_INFO-CONTACT-EMAIL=dev@some_team.com
+QUARKUS_MAILER_MOCK=true
