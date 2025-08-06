@@ -44,3 +44,6 @@ nb-configuration.xml
 
 api/cat-data/
 .github
+
+# Docker
+docker-compose.yml
